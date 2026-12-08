@@ -1,23 +1,24 @@
-![Asif Abbas — WordPress, WooCommerce & DevOps Engineer](github-banner.png)
+![Asif Abbas — DevOps Engineer](github-banner.png)
 
 <div align="center">
 
 # 👋 Hi, I'm Asif Abbas
 
-### WordPress Designer & Developer | WooCommerce | DevOps Engineer
+### DevOps Engineer
 
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://asifabbasdkl.netlify.app/)
-[![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://www.fiverr.com/asifabbasdkl/build-a-woocommerce-online-store-with-payment-setup)
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/ASIFABBASDKL)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/ASIFABBASDKL)
+[![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://github.com/ASIFABBASDKL)
+[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://asifabbasdkl.netlify.app/)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://www.fiverr.com/asifabbasdkl/build-a-woocommerce-online-store-with-payment-setup)
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/ASIFABBASDKL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/asifabbasdkl)
 
 </div>
 
-I'm **Asif Abbas**, a WordPress Designer & Developer and DevOps Engineer based in **Islamabad, Pakistan** — with **5+ years in WordPress / WooCommerce** and **3+ years in DevOps**, and **15+ freelance projects** for clients in the UAE, UK and Australia.
+I'm **Asif Abbas**, a **DevOps Engineer** based in **Islamabad, Pakistan** — DevOps Engineer at 99 Technologies, with **3+ years in DevOps** and **5+ years in WordPress / WooCommerce**, and **15+ freelance projects** for clients in the UAE, UK and Australia.
 
 I build fast, SEO-friendly WordPress websites, WooCommerce stores, Laravel SaaS / CRM platforms and REST APIs — and I deploy them properly on AWS / Linux with Docker, CI/CD and monitoring.
 
@@ -136,10 +137,10 @@ Laravel CRM and hotel management systems — admin dashboards, bookings, custome
 
 <div align="center">
 
-[![AWS DevOps Engineer – Professional](https://img.shields.io/badge/AWS_DevOps_Engineer-Professional-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
-[![Certified Kubernetes Administrator (CKA)](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
-[![Microsoft DevOps Engineer Expert](https://img.shields.io/badge/Microsoft_DevOps_Engineer-Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
-[![HashiCorp Certified: Terraform Associate](https://img.shields.io/badge/Terraform-Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+<img src="cert-aws-devops.png" alt="AWS Certified DevOps Engineer – Professional" width="130" />
+<img src="cert-cka.png" alt="Certified Kubernetes Administrator (CKA)" width="130" />
+<img src="cert-microsoft-devops.png" alt="Microsoft Certified DevOps Engineer Expert" width="130" />
+<img src="cert-terraform.png" alt="HashiCorp Certified: Terraform Associate" width="130" />
 
 </div>
 
