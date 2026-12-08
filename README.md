@@ -118,10 +118,10 @@ Laravel CRM and hotel management systems — admin dashboards, bookings, custome
 
 <div align="center">
 
-![Asif's GitHub stats](https://github-readme-stats.vercel.app/api?username=ASIFABBASDKL&show_icons=true&theme=tokyonight&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ASIFABBASDKL&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ASIFABBASDKL&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ASIFABBASDKL&theme=tokyonight)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ASIFABBASDKL&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=ASIFABBASDKL&theme=tokyonight)
 
 </div>
 
