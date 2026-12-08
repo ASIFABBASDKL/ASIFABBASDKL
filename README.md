@@ -1,209 +1,174 @@
+![Asif Abbas — WordPress, WooCommerce & DevOps Engineer](github-banner.png)
+
+<div align="center">
+
 # 👋 Hi, I'm Asif Abbas
 
-### Full-Stack Laravel Developer \| Software Engineer \| DevOps-Oriented Engineer
+### WordPress Designer & Developer | WooCommerce | DevOps Engineer | Co-founder & CEO, SoftCity Solutions
 
-I'm **Asif Abbas**, a Software Engineer and Full-Stack Developer based
-in Pakistan. I build and maintain web applications, SaaS platforms,
-e-commerce solutions, CRM systems, REST APIs, and business management
-software.
+[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://asifabbasdkl.netlify.app/)
+[![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://www.fiverr.com/asifabbasdkl/build-a-woocommerce-online-store-with-payment-setup)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/ASIFABBASDKL)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/ASIFABBASDKL)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/ASIFABBASDKL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/asifabbasdkl)
 
-I work with **GOFTECH Solutions**, contributing to real-world software
-projects from planning and development through deployment and
-maintenance. My focus is on building reliable, scalable, secure, and
-user-friendly digital products.
+</div>
 
-------------------------------------------------------------------------
+I'm **Asif Abbas**, a WordPress Designer & Developer and DevOps Engineer based in **Islamabad, Pakistan** — with **5+ years in WordPress / WooCommerce** and **3+ years in DevOps**, and **15+ freelance projects** for clients in the UAE, UK and Australia.
+
+I build fast, SEO-friendly WordPress websites, WooCommerce stores, Laravel SaaS / CRM platforms and REST APIs — and I deploy them properly on AWS / Linux with Docker, CI/CD and monitoring.
+
+Co-founder & CEO of **SoftCity Solutions** — a custom software company delivering CRM, ERP, web and mobile products since 2024.
+
+---
 
 ## 🚀 About Me
 
--   💻 Full-Stack Developer focused on **Laravel, PHP, and modern web
-    technologies**
--   🌐 Experienced in building web applications, admin panels, CRM
-    systems, and SaaS products
--   📱 Working with **Flutter and Dart** for cross-platform mobile
-    applications
--   🛒 Building e-commerce solutions with **WooCommerce, Shopify, and
-    custom platforms**
--   🔌 Developing and integrating REST APIs and third-party services
--   🗄️ Working with MySQL and relational database design
--   ⚙️ Familiar with Linux servers, deployment workflows, Git, and
-    DevOps fundamentals
--   ☁️ Experience with production deployment and hosting environments,
-    including VPS and cloud workflows
--   🤝 Comfortable translating business requirements into practical
-    technical solutions
--   📚 Continuously improving my skills in software architecture,
-    security, performance, and automation
+- 💻 **WordPress 5+ years** — custom themes, Elementor, WooCommerce, payment setup, speed & SEO optimisation
+- 🛒 **WooCommerce & Shopify** — complete online stores, products, checkout, shipping & payments
+- ⚙️ **DevOps 3+ years** — AWS, Docker, Kubernetes (EKS), Terraform, Ansible, ArgoCD, Jenkins, CI/CD
+- 💻 **Full-Stack** — Laravel, PHP, MySQL, REST APIs, React / Next.js, Node.js
+- 📱 **Flutter & Dart** — cross-platform mobile apps connected to backend APIs
+- 🗄️ **Databases** — MySQL, MariaDB, Firebase
+- ☁️ **Cloud & Deployment** — AWS EC2 / EKS, GCP, Linux, Nginx, DNS & SSL, VPS
+- 🤝 Translating business requirements into reliable, scalable, production-ready software
 
-------------------------------------------------------------------------
+---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### WordPress & E-Commerce
+`WordPress` · `WooCommerce` · `Elementor` · `Shopify` · `SEO` · `PHP` · `MySQL`
 
-`PHP` · `JavaScript` · `TypeScript` · `Dart` · `SQL`
+### Backend & APIs
+`Laravel` · `Livewire` · `PHP` · `Node.js` · `Express` · `REST APIs` · `MySQL` · `MariaDB`
 
-### Backend & Web Development
+### Frontend
+`React` · `Next.js` · `JavaScript` · `TypeScript` · `Tailwind CSS` · `HTML5` · `CSS3` · `Vite` · `Blade` · `Alpine.js`
 
-`Laravel` · `Livewire` · `Node.js` · `REST APIs` · `WordPress` ·
-`WooCommerce` · `Shopify`
-
-### Frontend Development
-
-`React` · `Next.js` · `Vite` · `Tailwind CSS` · `HTML5` · `CSS3` ·
-`Alpine.js` · `Blade`
-
-### Mobile Development
-
+### Mobile
 `Flutter` · `Dart` · `Firebase` · `Android` · `iOS`
 
-### Databases
+### DevOps & Cloud
+`AWS` · `GCP` · `Docker` · `Kubernetes` · `Terraform` · `Ansible` · `ArgoCD` · `Jenkins` · `AWS CodePipeline` · `Prometheus` · `Grafana` · `Linux` · `Nginx` · `Git` · `GitHub` · `GitLab` · `CI/CD`
 
-`MySQL` · `MariaDB` · `Firebase`
+---
 
-### DevOps & Tools
+## 💼 Experience
 
-`Linux` · `AWS EC2` · `Git` · `GitHub` · `GitLab` · `CI/CD Fundamentals`
-· `VPS Deployment` · `Postman`
+### DevOps Engineer — 99 Technologies, Islamabad
+**Jul 2026 – Present · On-site**
 
-------------------------------------------------------------------------
+AWS / GCP cloud, Docker & Kubernetes, Terraform, CI/CD pipelines, Linux servers, deployment & monitoring.
 
-## 💼 Professional Experience
+### Co-founder & CEO — SoftCity Solutions, Islamabad
+**2024 – Present**
 
-### Full-Stack Laravel Developer / DevOps-Oriented Engineer
+Custom software company — CRM, ERP, SaaS, websites and mobile apps. 240+ projects, 90+ clients, 18 countries.
 
-**GOFTECH Solutions** · Islamabad, Pakistan
+### WordPress Designer & Developer — GOFTECH Solutions, Islamabad
+**Sep 2025 – Nov 2026**
 
--   Develop and maintain web applications using Laravel, PHP, and MySQL.
--   Build admin dashboards, CRM systems, SaaS platforms, and business
-    management tools.
--   Develop REST APIs and integrate third-party services.
--   Build and maintain e-commerce websites and online stores.
--   Work on Flutter mobile applications and connect them with backend
-    APIs.
--   Deploy applications, troubleshoot production issues, and improve
-    performance.
--   Use Git-based workflows to manage source code and collaborate on
-    projects.
--   Work with clients and teams to turn requirements into maintainable
-    software.
+WordPress / WooCommerce websites, custom development, client projects from planning to deployment and maintenance.
 
-------------------------------------------------------------------------
+### Senior Software Engineer — SoftCity Solutions
+**Apr – Oct 2025**
+
+Full-stack Laravel / web development, SaaS and business management tools.
+
+---
 
 ## 🌐 Selected Projects
 
 ### KONNECT
-
-WhatsApp Business automation and CRM platform with booking forms,
-templates, flows, and customer communication features.
-
-**Technologies:** Laravel · Livewire · WhatsApp Business API · REST APIs
+WhatsApp Business automation & CRM platform — booking forms, templates, flows, customer communication.
+**Tech:** Laravel · Livewire · WhatsApp Business API · REST APIs
 
 ### King Driving School
+Public website + management portal + sales portal + mobile app workflows.
+**Tech:** Laravel · PHP · MySQL · Flutter · REST APIs
 
-Digital platform combining a public website, management portal, sales
-portal, and mobile application workflows.
+### DK Lighting — WooCommerce Store
+E-commerce platform with React frontend and backend API for products & store.
+**Tech:** React · Vite · Node.js · Express · MySQL
 
-**Technologies:** Laravel · PHP · MySQL · Flutter · REST APIs
+### AVW — WordPress Website
+Professional WordPress business website.
 
-### DK Lighting
-
-E-commerce platform with a React frontend and backend API for product
-and store functionality.
-
-**Technologies:** React · Vite · Node.js · Express · MySQL
+### Fleamail — WooCommerce Store
+WooCommerce online store with payment setup.
 
 ### Sara Pure Essence
-
-E-commerce frontend for a product range covering men's and women's
-categories, oils, products, and blog content.
-
-**Technologies:** Next.js · React
+E-commerce frontend — men's & women's categories, oils, products & blog.
+**Tech:** Next.js · React
 
 ### FuelLedger
-
-Petrol pump management SaaS concept tailored to business workflows in
-Pakistan.
-
-**Focus:** Inventory · Branch Management · Sales · Reporting ·
-Role-Based Access
+Petrol pump management SaaS — Inventory, Branch Management, Sales, Reporting, Role-Based Access.
 
 ### Enjoy Pakistan Tour
+Travel web application.
+**Tech:** React · Node.js · MySQL
 
-Travel-focused web application project.
+### Edmate CRM & Hotel Management
+Laravel CRM and hotel management systems — admin dashboards, bookings, customers & reporting.
+**Tech:** Laravel · PHP · MySQL · Blade
 
-**Technologies:** React · Node.js · MySQL
+---
 
-### Other Work
+## 📊 GitHub Stats
 
-My broader project experience includes business websites, booking
-systems, CRM platforms, admin dashboards, e-commerce stores, API
-integrations, and mobile applications.
+<div align="center">
 
-------------------------------------------------------------------------
+![Asif's GitHub stats](https://github-readme-stats.vercel.app/api?username=ASIFABBASDKL&show_icons=true&theme=tokyonight&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ASIFABBASDKL&layout=compact&theme=tokyonight)
 
-## 🔥 What I Like Building
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ASIFABBASDKL&theme=tokyonight)
 
-``` text
-Backend              → Laravel + PHP
-Frontend             → React + Next.js + Tailwind CSS
-Mobile Apps          → Flutter + Dart
-Databases            → MySQL + MariaDB + Firebase
-APIs                 → REST APIs + Third-Party Integrations
-E-Commerce           → WooCommerce + Shopify + Custom Solutions
-Business Software    → CRM + SaaS + Admin Dashboards
-Deployment           → Linux + VPS + AWS EC2
-Version Control      → Git + GitHub + GitLab
-Testing              → Postman + API Testing
-```
+</div>
 
-------------------------------------------------------------------------
+---
 
-## 🎯 Current Focus
+## 🎯 Currently
 
-I'm focused on becoming a stronger software engineer and building
-production-ready applications, with particular attention to:
+- Open to **freelance WordPress / WooCommerce projects** and **remote DevOps roles**
+- Building WordPress + SEO websites that rank and convert
+- Improving CI/CD, Kubernetes and cloud automation
 
--   Scalable Laravel application architecture
--   Clean code and maintainable design patterns
--   API design, authentication, and integrations
--   Modern frontend development
--   Flutter app development
--   Linux server management and deployment
--   CI/CD and DevOps practices
--   Database optimisation and application performance
--   Application security and testing
+## 🏆 Certifications — 2025
 
-------------------------------------------------------------------------
+- AWS DevOps Engineer – Professional
+- Certified Kubernetes Administrator (CKA)
+- Microsoft DevOps Engineer Expert
+- HashiCorp Certified: Terraform Associate
+
+---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with developers, founders, clients, recruiters, and technology teams.
-
 - **Portfolio:** [asifabbasdkl.netlify.app](https://asifabbasdkl.netlify.app/)
-- **LinkedIn:** [linkedin.com/in/asifabbasdkl](https://www.linkedin.com/in/asifabbasdkl/)
-- **GitHub:** [github.com/asifabbasdkl](https://github.com/asifabbasdkl)
-- **Facebook:** [facebook.com/asifabbasdkl](https://www.facebook.com/asifabbasdkl)
-- **Instagram:** [instagram.com/asifabbasdkl](https://www.instagram.com/asifabbasdkl)
-- **Twitter / X:** [twitter.com/ASIFABBASDKL](https://twitter.com/ASIFABBASDKL)
-- **Fiverr:** [fiverr.com/asifabbasdkl](https://www.fiverr.com/asifabbasdkl?public_mode=true)
+- **Email:** asifabbasdkl@gmail.com
+- **LinkedIn:** [linkedin.com/in/asifabbasdkl](https://www.linkedin.com/in/asifabbasdkl)
+- **Fiverr:** [fiverr.com/asifabbasdkl](https://www.fiverr.com/asifabbasdkl)
 - **Freelancer:** [freelancer.com/u/asifabbasdkl](https://www.freelancer.com/u/asifabbasdkl)
+- **X / Twitter:** [@ASIFABBASDKL](https://twitter.com/ASIFABBASDKL)
+- **Instagram:** [instagram.com/asifabbasdkl](https://www.instagram.com/asifabbasdkl)
+- **Facebook:** [facebook.com/asifabbasdkl](https://www.facebook.com/asifabbasdkl)
 
-## 🌍 Opportunities
+## 🌍 Hire Me For
 
-I'm open to opportunities involving:
-
--   Full-Stack Web Development
--   Laravel / PHP Development
--   SaaS and Business Applications
--   REST API and Backend Development
--   Flutter / Mobile Application Development
--   E-Commerce Development
--   Cloud, Deployment, and DevOps
+- WordPress Website Design & Development
+- WooCommerce Online Store + Payment Setup
+- SEO-Optimised Websites
+- Laravel / PHP Development, SaaS & CRM
+- REST API & Backend Development
+- Flutter Mobile Apps
+- AWS / DevOps / CI/CD with Docker & Kubernetes
 
 **Have an idea or project? Let's build something useful.**
 
-------------------------------------------------------------------------
+---
 
-⭐ If you find my work useful, explore my repositories and connect with
-me.
+⭐ If you find my work useful, explore my repositories and connect with me.
