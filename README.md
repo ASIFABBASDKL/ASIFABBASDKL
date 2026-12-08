@@ -4,7 +4,7 @@
 
 # 👋 Hi, I'm Asif Abbas
 
-### WordPress Designer & Developer | WooCommerce | DevOps Engineer | Co-founder & CEO, SoftCity Solutions
+### WordPress Designer & Developer | WooCommerce | DevOps Engineer | CEO, SoftCity Solutions
 
 [![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://asifabbasdkl.netlify.app/)
 [![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)](https://www.fiverr.com/asifabbasdkl/build-a-woocommerce-online-store-with-payment-setup)
@@ -21,7 +21,7 @@ I'm **Asif Abbas**, a WordPress Designer & Developer and DevOps Engineer based i
 
 I build fast, SEO-friendly WordPress websites, WooCommerce stores, Laravel SaaS / CRM platforms and REST APIs — and I deploy them properly on AWS / Linux with Docker, CI/CD and monitoring.
 
-Co-founder & CEO of **SoftCity Solutions** — a custom software company delivering CRM, ERP, web and mobile products since 2024.
+CEO of **SoftCity Solutions** — a custom software company delivering CRM, ERP, web and mobile products since 2024.
 
 ---
 
@@ -64,7 +64,7 @@ Co-founder & CEO of **SoftCity Solutions** — a custom software company deliver
 
 AWS / GCP cloud, Docker & Kubernetes, Terraform, CI/CD pipelines, Linux servers, deployment & monitoring.
 
-### Co-founder & CEO — SoftCity Solutions, Islamabad
+### CEO — SoftCity Solutions, Islamabad
 **2024 – Present**
 
 Custom software company — CRM, ERP, SaaS, websites and mobile apps. 240+ projects, 90+ clients, 18 countries.
