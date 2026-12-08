@@ -134,10 +134,19 @@ Laravel CRM and hotel management systems — admin dashboards, bookings, custome
 
 ## 🏆 Certifications — 2025
 
-- AWS DevOps Engineer – Professional
-- Certified Kubernetes Administrator (CKA)
-- Microsoft DevOps Engineer Expert
-- HashiCorp Certified: Terraform Associate
+<div align="center">
+
+[![AWS DevOps Engineer – Professional](https://img.shields.io/badge/AWS_DevOps_Engineer-Professional-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+[![Certified Kubernetes Administrator (CKA)](https://img.shields.io/badge/CKA-Certified_Kubernetes_Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+[![Microsoft DevOps Engineer Expert](https://img.shields.io/badge/Microsoft_DevOps_Engineer-Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+[![HashiCorp Certified: Terraform Associate](https://img.shields.io/badge/Terraform-Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.linkedin.com/in/asifabbasdkl)
+
+</div>
+
+- AWS DevOps Engineer – Professional — 2025
+- Certified Kubernetes Administrator (CKA) — 2025
+- Microsoft DevOps Engineer Expert — 2025
+- HashiCorp Certified: Terraform Associate — 2025
 
 ---
 
